@@ -6,19 +6,20 @@ Automatically updated on every push to `main`.
 
 | Category | Score |
 |---|---|
-| Performance | 🟢 96 |
+| Performance | 🟢 99 |
 | Accessibility | 🟢 100 |
 | Best Practices | 🟢 96 |
 | SEO | 🟢 100 |
 
-- **Commit:** [`449b138`](https://github.com/sehyun0518/blog/commit/449b138716aeb739e78b995c616f22fb8ecddfb7)
-- **Date:** 2026-04-16 08:22 UTC
-- **Full report:** [View on LHCI public storage](https://storage.googleapis.com/lighthouse-infrastructure.appspot.com/reports/1776327726804-94251.report.html)
+- **Commit:** [`dcb7d13`](https://github.com/sehyun0518/blog/commit/dcb7d1302e0a1911d342a0af79a598826d19658a)
+- **Date:** 2026-04-16 08:33 UTC
+- **Full report:** [View on LHCI public storage](https://storage.googleapis.com/lighthouse-infrastructure.appspot.com/reports/1776328398917-84602.report.html)
 
 ## History
 
 | Date | Commit | Performance | Accessibility | Best Practices | SEO |
 |---|---|---|---|---|---|
+| 2026-04-16 08:33 UTC | [`dcb7d13`](https://github.com/sehyun0518/blog/commit/dcb7d1302e0a1911d342a0af79a598826d19658a) | 🟢 99 | 🟢 100 | 🟢 96 | 🟢 100 |
 | 2026-04-16 08:22 UTC | [`449b138`](https://github.com/sehyun0518/blog/commit/449b138716aeb739e78b995c616f22fb8ecddfb7) | 🟢 96 | 🟢 100 | 🟢 96 | 🟢 100 |
 | 2026-04-16 07:51 UTC | [`edf6142`](https://github.com/sehyun0518/blog/commit/edf6142cb23124420fe09f69ec955bf29e95c128) | 🟢 98 | 🟢 100 | 🟢 96 | 🟢 100 |
 | 2026-04-16 07:30 UTC | [`c083372`](https://github.com/sehyun0518/blog/commit/c083372326c30af9b5aa5f5eadab8d655b76a070) | 🟢 99 | 🟢 100 | 🟢 96 | 🟢 100 |
