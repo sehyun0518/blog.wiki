@@ -6,19 +6,20 @@ Automatically updated on every push to `main`.
 
 | Category | Score |
 |---|---|
-| Performance | 🟢 99 |
+| Performance | 🟢 98 |
 | Accessibility | 🟢 100 |
 | Best Practices | 🟢 96 |
 | SEO | 🟢 100 |
 
-- **Commit:** [`d99ba94`](https://github.com/sehyun0518/blog/commit/d99ba946b4804b775cfaaaa6e4d9e299b5428f41)
-- **Date:** 2026-04-16 09:02 UTC
-- **Full report:** [View on LHCI public storage](https://storage.googleapis.com/lighthouse-infrastructure.appspot.com/reports/1776330131129-85898.report.html)
+- **Commit:** [`8ad0e43`](https://github.com/sehyun0518/blog/commit/8ad0e433172ccd80debf9a3dbf79f6239924d30c)
+- **Date:** 2026-04-22 00:22 UTC
+- **Full report:** [View on LHCI public storage](https://storage.googleapis.com/lighthouse-infrastructure.appspot.com/reports/1776817357100-19414.report.html)
 
 ## History
 
 | Date | Commit | Performance | Accessibility | Best Practices | SEO |
 |---|---|---|---|---|---|
+| 2026-04-22 00:22 UTC | [`8ad0e43`](https://github.com/sehyun0518/blog/commit/8ad0e433172ccd80debf9a3dbf79f6239924d30c) | 🟢 98 | 🟢 100 | 🟢 96 | 🟢 100 |
 | 2026-04-16 09:02 UTC | [`d99ba94`](https://github.com/sehyun0518/blog/commit/d99ba946b4804b775cfaaaa6e4d9e299b5428f41) | 🟢 99 | 🟢 100 | 🟢 96 | 🟢 100 |
 | 2026-04-16 08:50 UTC | [`3fa52a6`](https://github.com/sehyun0518/blog/commit/3fa52a6b1ccd3024f3b28b28109bd6603096b62c) | 🟢 95 | 🟢 100 | 🟢 96 | 🟢 100 |
 | 2026-04-16 08:50 UTC | [`45a3d03`](https://github.com/sehyun0518/blog/commit/45a3d033ddca6b4231385c2ed1406ce3afc61be2) | 🟢 99 | 🟢 100 | 🟢 96 | 🟢 100 |
